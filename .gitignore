@@ -1,0 +1,104 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.log
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Kiro
+.kiro/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Build outputs
+frontend/public/
+frontend/dist/
+
+# 模型文件（太大，不上传到GitHub）
+backend/models/
+*.bin
+*.safetensors
+*.ckpt
+*.pth
+
+# 数据文件
+backend/github_stars.json
+*.sqlite
+*.db
+
+# 文档（除了README.md）
+部署指南_传统方式.md
+部署指南_简易方式.md
+查看Mermaid图表.md
+开发日志_问题与解决方案.md
+客户部署指南.md
+客户电脑部署指南.md
+文档生成完成说明.md
+系统架构图.md
+系统实现图.html
+系统实现图.md
+questions and answers.md
+中文电影评论情感分析_PRD.docx
+安装Mermaid扩展.bat
+文档/
+
+# 批处理脚本
+*.bat
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 测试覆盖率
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# 临时文件
+*.tmp
+*.temp
+*.bak

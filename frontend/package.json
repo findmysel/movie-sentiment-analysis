@@ -1,0 +1,36 @@
+{
+  "type": "module",
+  "name": "movie-sentiment-analysis-031910-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "vue-router": "^4.2.5",
+    "element-plus": "latest",
+    "@element-plus/icons-vue": "latest",
+    "pinia": "^2.1.7",
+    "vue-toastification": "next",
+    "axios": "^1.6",
+    "echarts": "latest",
+    "@fortawesome/fontawesome-svg-core": "latest",
+    "@fortawesome/free-solid-svg-icons": "latest",
+    "@fortawesome/vue-fontawesome": "latest",
+    "@fortawesome/free-brands-svg-icons": "latest",
+    "animate.css": "latest",
+    "@fortawesome/fontawesome-free": "latest",
+    "bootstrap": "^5.3.0",
+    "chart.js": "latest",
+    "particles.js": "^2.0.0",
+    "socket.io-client": "latest",
+    "uuid": "latest",
+    "vuex": "^4.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.2.8"
+  }
+}

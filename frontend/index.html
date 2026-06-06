@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+  <title>电影情感分析系统</title>
+  <!-- 引入Element Plus样式 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/element-plus/2.3.8/index.css" />
+  <!-- 引入Animate.css动画库 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <!-- 自定义样式 -->
+  <style>
+    .loading-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #303133, #606266);
+      color: #fff;
+      font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
+    }
+    
+    .loading-logo {
+      font-size: 5rem;
+      margin-bottom: 1rem;
+      animation: pulse 2s infinite;
+    }
+    
+    .loading-text {
+      font-size: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    
+    .loading-spinner {
+      width: 50px;
+      height: 50px;
+      border: 5px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50%;
+      border-top-color: #ffc107;
+      animation: spin 1s ease-in-out infinite;
+    }
+    
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+    
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    
+    #app {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- 加载动画 -->
+  <div class="loading-container animate__animated animate__fadeIn">
+    <div class="loading-logo">🎬</div>
+    <div class="loading-text">电影情感分析系统</div>
+    <div class="loading-spinner"></div>
+  </div>
+  
+  <!-- Vue应用挂载点 -->
+  <div id="app"></div>
+  
+  <!-- 脚本 -->
+  <script>
+    // 监听页面加载完成
+    window.addEventListener('load', function() {
+      // 延迟隐藏加载动画，显示应用
+      setTimeout(function() {
+        document.querySelector('.loading-container').classList.add('animate__fadeOut');
+        setTimeout(function() {
+          document.querySelector('.loading-container').style.display = 'none';
+          document.getElementById('app').style.display = 'block';
+        }, 500);
+      }, 1000);
+      
+      // 全局错误处理
+      window.addEventListener('error', function(event) {
+        console.error('全局JS错误:', event.message);
+        // 可以在这里添加错误上报逻辑
+      });
+    });
+    
+    // 检测浏览器兼容性
+    function checkBrowserCompatibility() {
+      const isIE = navigator.userAgent.indexOf('MSIE') !== -1 || navigator.userAgent.indexOf('Trident/') !== -1;
+      
+      if (isIE) {
+        alert('您正在使用不受支持的浏览器。请使用Chrome、Firefox、Safari或Edge浏览器以获得最佳体验。');
+      }
+    }
+    
+    checkBrowserCompatibility();
+  </script>
+  
+  <!-- 引入Vue应用入口文件 -->
+  <script type="module" src="/src/main.js"></script>
+  
+  <!-- 默认账户提示 -->
+  <script>
+    // 在控制台显示默认账户信息
+    console.info('%c默认管理员账户 %c用户名: admin 密码: 123456', 
+      'background:#ffc107; color:#303133; padding: 3px; border-radius: 3px 0 0 3px;',
+      'background:#303133; color:#fff; padding: 3px; border-radius: 0 3px 3px 0;'
+    );
+  </script>
+</body>
+</html>
